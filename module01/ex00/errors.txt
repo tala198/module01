@@ -1,0 +1,37 @@
+Verification of the AI answer against the official portal
+
+I checked all six benefits in the AI answer against the portal. Three are wrong. Benefits 1, 5 and 6 are consistent with the portal.
+
+Mistake 1: Young Traveller Grant (AI's item 2, portal §2)
+
+what the AI claimed:"If you are under 35, you can also get the Young Traveller Grant... This grant is available to all private-sector employees under 35."
+
+What the portal states (§2):
+- Who for: "Young people under 30 in an apprenticeship or vocational training."
+- Conditions: "be enrolled in a training centre or have an ongoing apprenticeship contract; rent a home near the place of training or the host company."
+
+Why it's wrong:The AI got the age limit wrong (35 instead of 30). It also invented the target group. The grant is not open to private-sector employees. It is reserved for people in an apprenticeship or vocational training. Being a private-sector employee does not qualify you.
+
+Mistake 2: Large Family Bonus (AI's item 3, portal §3)
+
+What the AI claimed:"With two dependent children, you can claim the Large Family Bonus... It is paid to families from two dependent children."
+
+What the portal states (§3):
+- Who for: "Families with at least 3 dependent children, the youngest born less than 2 years ago (or expected)."
+- Conditions: "the move takes place between the 4th month of pregnancy and the youngest child's 2nd birthday."
+
+Why it's wrong: The AI lowered the threshold from three children to two and left out the condition about the youngest child's age. With children aged 9 and 6, your household meets neither requirement: you have two children, and the youngest is not under 2. The AI's statement that you can claim this bonus is therefore incorrect. The "within 6 months of the move" deadline is correct, but it does not matter here because you are not eligible.
+
+Mistake 3: "Family Mobility" tax credit (AI's item 4, no portal section)
+
+What the AI claimed:"For the past two years, families moving for work have been entitled to a Family Mobility tax credit equal to 25% of moving costs, capped at €2,000. Simply declare the amount of your costs in box 7MF of your galactic tax return."
+
+What the portal states:No such benefit appears anywhere among §1 to §7. The only tax-related benefit is §5, the "Moving costs deduction" (a deduction of actual expenses, not a credit). The portal also ends with this statement: "No other moving benefit is currently offered by the organisations of the Galactic Union." The portal also says it is the "only official source" and that it prevails over any contradicting source.
+
+Why it's wrong:The tax credit, its 25% rate, the €2,000 cap and "box 7MF" are not in the portal. Since the portal says no other moving benefit exists, this benefit is fabricated.
+
+Not counted as mistakes
+- Work Mobility Pass (§1):The AI's description is broadly consistent with the portal: private company, relocation, apply before paying costs. It left out the details that the company must have at least 10 employees and the new home must be more than 70 km away or on another planet. The portal's maximum is €1,500.
+- Actual expenses deduction (§5):Matches the portal, including the warning about the 10% allowance.
+- Employer contribution (§6):Matches the portal.
+- Omission:The AI did not mention the Towel Grant (§4), which is for households that move their main residence to another planet. It requires annual household income below €60,000 and an application within 3 months of moving in. This is an omission, not a false claim, so I did not count it among the three mistakes. Whether it applies to you depends on facts the portal text alone doesn't settle.
